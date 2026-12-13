@@ -102,27 +102,9 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     if (getManualLanguage()) return
 
-    const controller = new AbortController()
-    async function detectLanguage() {
-      try {
-        const response = await fetch('/api/language', { cache: 'no-store', signal: controller.signal })
-        if (!response.ok) throw new Error(`Language detection failed: HTTP ${response.status}`)
-        const data: unknown = await response.json()
-        if (typeof data !== 'object' || data === null || !('language' in data) ||
-          (data.language !== 'es' && data.language !== 'en' && data.language !== null)) {
-          throw new Error('Language detection returned an invalid response')
-        }
-        if (!controller.signal.aborted && !getManualLanguage() && data.language !== null) {
-          detectedLanguage = data.language
-          window.dispatchEvent(new Event('portfolio-language-change'))
-        }
-      } catch (error) {
-        if (!controller.signal.aborted) console.error('Unable to detect the visitor’s language:', error)
-      }
-    }
-
-    void detectLanguage()
-    return () => controller.abort()
+    const preferred = (navigator.languages?.[0] ?? navigator.language ?? 'es').toLowerCase()
+    detectedLanguage = preferred.startsWith('es') ? 'es' : 'en'
+    window.dispatchEvent(new Event('portfolio-language-change'))
   }, [])
 
   const changeLanguage = (next: Language) => {
