@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
+import Image from 'next/image'
 import { ArrowUpRight, Menu, X } from 'lucide-react'
 import { useLanguage } from './language'
 
@@ -30,7 +31,7 @@ export function Navbar() {
   return (
     <header className={`navbar ${hidden && !open ? 'navbar-hidden' : ''}`}>
       <nav className="site-container nav-inner" aria-label={t('Navegación principal')}>
-        <a href="#inicio" className="brand" onClick={() => setOpen(false)}><span className="brand-mark">H<span>.</span></span><span className="brand-name">EDUARDO<br /><small>HERNÁNDEZ</small></span></a>
+        <a href="#inicio" className="brand" onClick={() => setOpen(false)}><Image className="brand-logo" src="/logo-htee.png" alt="HTEE" width={925} height={430} priority /></a>
         <div className="nav-links">{links.map((link) => <a key={link.href} href={link.href}>{t(link.label)}</a>)}</div>
         <div className="nav-actions">
           <div className="language-switch" role="group" aria-label="Idioma / Language">
