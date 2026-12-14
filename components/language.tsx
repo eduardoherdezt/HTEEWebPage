@@ -7,6 +7,8 @@ type Language = 'es' | 'en'
 const english = {
   'Inicio': 'Home', 'Sobre mí': 'About', 'Servicios': 'Services', 'Proyectos': 'Projects', 'Contacto': 'Contact',
   'Tarjeta digital': 'Digital card', 'VOLVER AL PORTAFOLIO': 'BACK TO PORTFOLIO',
+  'Escanea mi tarjeta': 'Scan my card',
+  'Código QR de la tarjeta digital': 'Digital business card QR code', 'Abrir tarjeta digital': 'Open digital card',
   'TARJETA DE PRESENTACIÓN DIGITAL': 'DIGITAL BUSINESS CARD',
   'Ingeniero de software': 'Software engineer',
   'Desarrollo soluciones digitales que convierten ideas en experiencias útiles.': 'I build digital solutions that turn ideas into useful experiences.',

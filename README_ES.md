@@ -52,7 +52,10 @@ Abre en tu navegador: **http://localhost:3000**
 
 ### Tarjeta de presentación digital
 La tarjeta está disponible en `/tarjeta` y también desde la navegación del
-portafolio. Sus datos y enlaces se editan en `components/digital-card.tsx`.
+portafolio, donde se puede mostrar un código QR. El QR apunta a
+`https://hteesoftware.com/tarjeta.html`, por lo que primero debes publicar el
+contenido de `out` en ese dominio. Si cambias el dominio, actualiza `cardUrl`
+en `components/navbar.tsx`. Sus datos y enlaces se editan en `components/digital-card.tsx`.
 Si cambias los datos de contacto, actualiza también `public/eduardo-hernandez.vcf`,
 que es el archivo descargable para guardar el contacto.
 
