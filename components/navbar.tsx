@@ -10,6 +10,7 @@ const links = [
   { href: '#sobre-mi', label: 'Sobre mí' },
   { href: '#servicios', label: 'Servicios' },
   { href: '#proyectos', label: 'Proyectos' },
+  { href: '/tarjeta', label: 'Tarjeta digital' },
 ] as const
 
 export function Navbar() {

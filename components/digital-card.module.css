@@ -1,0 +1,113 @@
+.page {
+  min-height: 100svh;
+  padding: 0 32px;
+  background: radial-gradient(ellipse at 50% 35%, #12303c 0%, #091723 38%, #060c17 75%);
+}
+.shell { max-width: 1030px; margin: auto; }
+.back { position: absolute; z-index: 2; top: 8px; left: 8px; display: grid; place-items: center; width: 40px; height: 40px; border: 1px solid rgba(167, 196, 218, .2); border-radius: 6px; color: #c9d9dd; background: #102b34; }
+.back:hover, .portfolio:hover { color: #54dfd1; }
+.language { position: absolute; top: 5px; right: 12px; display: flex; gap: 8px; align-items: center; color: #607989; font-size: 11px; font-weight: 700; }
+.language button { border: 0; padding: 8px 2px; color: #8ca1b4; background: transparent; }
+.language button[aria-pressed="true"], .language button:hover { color: #54dfd1; }
+.intro { display: flex; align-items: center; gap: 20px; margin: 55px 0 21px; }
+.eyebrow, .index, .detailsLabel, .socialHeading, .footer { font-size: 10px; font-weight: 700; letter-spacing: .16em; }
+.eyebrow { color: #54dfd1; }
+.dot { display: inline-block; width: 7px; height: 7px; margin-right: 7px; border-radius: 50%; background: #54dfd1; box-shadow: 0 0 12px #54dfd1; }
+.introLine { flex: 1; height: 1px; background: rgba(167, 196, 218, .15); }
+.index { color: #67818f; white-space: nowrap; }
+.card { position: relative; display: grid; grid-template-columns: 1fr 1fr; overflow: hidden; border: 1px solid rgba(149, 202, 211, .2); border-radius: 12px; box-shadow: 0 35px 100px rgba(0, 0, 0, .35); }
+.profile { position: relative; overflow: hidden; padding: 30px 42px 38px; background: radial-gradient(ellipse at 50% 42%, #22545b, #112c37 48%, #0c202c 100%); }
+.profile::before { content: ''; position: absolute; inset: 0; opacity: .14; background-image: linear-gradient(rgba(139, 191, 212, .25) 1px, transparent 1px), linear-gradient(90deg, rgba(139, 191, 212, .25) 1px, transparent 1px); background-size: 50px 50px; pointer-events: none; }
+.profileTop, .identity, .portraitWrap { position: relative; }
+.profileTop { display: flex; align-items: center; justify-content: space-between; padding-left: 24px; }
+.logo { width: 92px; max-width: 100%; height: auto; mix-blend-mode: screen; }
+.code { color: #83a3a8; font: 10px monospace; letter-spacing: .1em; }
+.portraitWrap { width: 205px; margin: 28px auto 27px; }
+.portrait { aspect-ratio: 1; overflow: hidden; border: 5px solid rgba(161, 229, 218, .12); border-radius: 50%; background: #29444a; box-shadow: 0 0 0 1px rgba(124, 214, 204, .35), 0 20px 50px rgba(0, 0, 0, .25); }
+.portrait img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.portraitMark { position: absolute; right: -9px; bottom: 8px; display: flex; align-items: center; justify-content: center; width: 46px; height: 46px; border: 1px solid #4b7f7d; border-radius: 7px; background: #102b34; font-size: 14px; font-weight: 800; }
+.portraitMark span { color: #54dfd1; }
+.identity { text-align: center; }
+.role { margin: 0 0 12px; color: #72e0d4; font-size: 10px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+.identity h1 { margin: 0; font-size: clamp(40px, 4.5vw, 57px); font-weight: 600; letter-spacing: -.055em; line-height: 1.03; }
+.identity h1 span { color: #70e4d8; }
+.bio { max-width: 315px; margin: 20px auto; color: #aac3c9; font-size: 13px; line-height: 1.7; }
+.location { display: flex; align-items: center; justify-content: center; gap: 7px; margin: 0; color: #9eb8bf; font-size: 11px; }
+.location svg { color: #54dfd1; }
+.details { position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 36px; padding: 44px 48px; background: #0c1928; }
+.detailsLabel { display: flex; align-items: center; justify-content: space-between; color: #67b9b1; }
+.spark { color: #54dfd1; font-size: 23px; }
+.details h2 { max-width: 360px; margin: 30px 0 12px; font-size: clamp(28px, 3vw, 38px); font-weight: 600; letter-spacing: -.045em; line-height: 1.15; }
+.description { margin: 0; color: #92a7b6; font-size: 13px; line-height: 1.7; }
+.contactList { margin-top: 31px; border-top: 1px solid rgba(167, 196, 218, .13); }
+.contactRow { display: flex; align-items: center; gap: 15px; min-height: 79px; border-bottom: 1px solid rgba(167, 196, 218, .13); }
+.icon { display: grid; flex: 0 0 40px; place-items: center; height: 40px; border: 1px solid rgba(84, 223, 209, .2); border-radius: 7px; color: #67dcd0; background: rgba(84, 223, 209, .06); }
+.contactText { display: grid; flex: 1; min-width: 0; gap: 5px; }
+.contactText small, .socialHeading { color: #7f96a5; font-size: 9px; font-weight: 700; letter-spacing: .14em; }
+.contactText strong { overflow-wrap: anywhere; color: #e8f1f3; font-size: 13px; font-weight: 600; }
+.arrow { flex-shrink: 0; color: #6a8795; }
+.contactRow:hover .arrow { color: #54dfd1; }
+.socialHeading { margin-top: 28px; }
+.socials { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.socials a { display: inline-flex; align-items: center; gap: 8px; padding: 11px 13px; border: 1px solid #304554; border-radius: 6px; color: #c9d9dd; font-size: 11px; font-weight: 700; }
+.socials a:hover { border-color: #54dfd1; color: #54dfd1; }
+.socialIcon { flex: 0 0 14px; width: 14px; height: 14px; }
+.actions { display: grid; gap: 18px; }
+.save { display: flex; align-items: center; justify-content: center; gap: 12px; min-height: 53px; border-radius: 6px; background: #54dfd1; color: #071d25; font-size: 13px; font-weight: 700; }
+.save:hover { background: #8aeee2; }
+.portfolio { display: flex; align-items: center; justify-content: center; gap: 8px; color: #b7cbd0; font-size: 11px; font-weight: 700; }
+.footer { display: flex; justify-content: space-between; gap: 20px; padding: 25px 0 38px; color: #6d8491; font-size: 9px; }
+.footerDot { margin-left: 5px; color: #54dfd1; }
+@media (max-width: 700px), (orientation: landscape) and (max-height: 550px) {
+  .page { padding: 0 16px; }
+  .shell { max-width: 540px; }
+  .intro { gap: 10px; margin: 25px 0 14px; }
+  .eyebrow { font-size: 9px; }
+  .index, .code, .portraitMark, .bio, .detailsLabel, .details h2, .description, .socialHeading { display: none; }
+  .card { grid-template-columns: minmax(0, 40%) minmax(0, 60%); }
+  .profile { display: flex; flex-direction: column; justify-content: center; padding: 16px 10px; }
+  .profileTop { justify-content: center; padding-left: 40px; }
+  .logo { width: 65px; }
+  .portraitWrap { width: clamp(68px, 20vw, 100px); max-width: 100%; margin: 14px auto; }
+  .portrait { border-width: 3px; }
+  .role { margin-bottom: 8px; font-size: 9px; letter-spacing: .07em; line-height: 1.4; }
+  .identity h1 { font-size: clamp(17px, 5vw, 26px); }
+  .location { gap: 4px; margin-top: 12px; font-size: 10px; line-height: 1.4; }
+  .location svg { flex: 0 0 12px; width: 12px; }
+  .details { gap: 12px; padding: 42px 12px 14px; }
+  .contactList { margin: 0; }
+  .contactRow { min-height: 48px; gap: 0; }
+  .icon, .arrow { display: none; }
+  .contactText { gap: 3px; }
+  .contactText small { font-size: 9px; }
+  .contactText strong { font-size: 11px; line-height: 1.3; }
+  .socials { flex-wrap: nowrap; gap: 6px; margin-top: 10px; }
+  .socials a { flex: 1; justify-content: center; gap: 4px; min-width: 0; min-height: 40px; padding: 8px 4px; font-size: 10px; }
+  .socials a .socialArrow { display: none; }
+  .actions { gap: 6px; }
+  .save { min-height: 44px; gap: 5px; padding: 5px; font-size: 11px; text-align: center; }
+  .save svg { flex: 0 0 15px; width: 15px; }
+  .portfolio { min-height: 36px; gap: 3px; font-size: 10px; text-align: center; }
+  .portfolio svg { flex: 0 0 13px; width: 13px; }
+  .footer { padding: 18px 0 24px; font-size: 8px; }
+}
+@media (max-width: 360px) {
+  .page { padding: 0 12px; }
+  .details { padding-inline: 9px; }
+}
+@media (orientation: landscape) and (max-height: 550px) {
+  .page { display: flex; align-items: center; }
+  .shell { width: 100%; }
+  .intro { margin: 8px 0; }
+  .portraitWrap { width: 75px; margin: 8px auto; }
+  .location { margin-top: 8px; }
+  .profile { padding-block: 10px; }
+  .details { padding-block: 42px 10px; }
+  .details { gap: 8px; }
+  .contactRow { min-height: 44px; }
+  .socials { margin-top: 6px; }
+  .footer { padding: 8px 0; }
+}
+@media (orientation: landscape) and (max-height: 360px) {
+  .intro, .footer { display: none; }
+}

@@ -6,6 +6,14 @@ type Language = 'es' | 'en'
 
 const english = {
   'Inicio': 'Home', 'Sobre mí': 'About', 'Servicios': 'Services', 'Proyectos': 'Projects', 'Contacto': 'Contact',
+  'Tarjeta digital': 'Digital card', 'VOLVER AL PORTAFOLIO': 'BACK TO PORTFOLIO',
+  'TARJETA DE PRESENTACIÓN DIGITAL': 'DIGITAL BUSINESS CARD',
+  'Ingeniero de software': 'Software engineer',
+  'Desarrollo soluciones digitales que convierten ideas en experiencias útiles.': 'I build digital solutions that turn ideas into useful experiences.',
+  'Guardar contacto': 'Save contact', 'Hablemos de tu próximo proyecto.': 'Let’s talk about your next project.',
+  'Una buena idea comienza con una conversación.': 'A great idea starts with a conversation.',
+  'LLAMAR': 'CALL', 'CORREO': 'EMAIL', 'REDES': 'SOCIALS',
+  'Portafolio completo en hteesoftware.com': 'Full portfolio at hteesoftware.com', 'HECHO PARA CONECTAR': 'MADE TO CONNECT',
   'Navegación principal': 'Main navigation', 'Abrir menú': 'Open menu', 'Cerrar menú': 'Close menu', 'Hablemos': 'Let’s talk',
   'INGENIERÍA DE SOFTWARE & TECNOLOGÍA': 'SOFTWARE ENGINEERING & TECHNOLOGY',
   'Ideas que se convierten en': 'Ideas that become', 'soluciones digitales.': 'digital solutions.',

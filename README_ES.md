@@ -50,6 +50,12 @@ Abre en tu navegador: **http://localhost:3000**
 
 ## 🎨 PERSONALIZACIÓN BÁSICA
 
+### Tarjeta de presentación digital
+La tarjeta está disponible en `/tarjeta` y también desde la navegación del
+portafolio. Sus datos y enlaces se editan en `components/digital-card.tsx`.
+Si cambias los datos de contacto, actualiza también `public/eduardo-hernandez.vcf`,
+que es el archivo descargable para guardar el contacto.
+
 ### Idioma
 En Vercel, el país aproximado de la IP determina el idioma inicial: español para
 países hispanohablantes e inglés para los demás. El selector ES / EN recuerda la
