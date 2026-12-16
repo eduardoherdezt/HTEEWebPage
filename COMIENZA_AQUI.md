@@ -157,7 +157,8 @@ Reemplaza las URLs en los arrays de `images` en cada componente.
 Edita directamente los componentes, todo está bien comentado.
 
 **¿Funciona el formulario de contacto?**
-En desarrollo, solo muestra un mensaje. Para producción, integra Resend.
+El formulario envía los datos mediante Formspree. Verifica el correo de destino
+en tu cuenta de Formspree y realiza una prueba después de publicar.
 
 **¿Puedo cambiar los colores?**
 Sí, en `app/globals.css` y en los componentes (clases de TailwindCSS).

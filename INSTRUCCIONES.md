@@ -134,18 +134,10 @@ vercel
 
 ## 📧 Formulario de Contacto
 
-El formulario está configurado para simulación local. Para producción, integra un servicio como:
-- **Resend** (Recomendado para devs)
-- **SendGrid**
-- **Mailgun**
-- **Formspree**
-
-Instala Resend:
-```bash
-npm install resend
-```
-
-Y actualiza `components/contact-section.tsx` con tu API key.
+El formulario envía los datos directamente a Formspree. Verifica el correo de
+destino en tu cuenta y realiza una prueba de entrega después de publicar.
+Para cambiar el formulario de Formspree, actualiza su URL en
+`components/contact-section.tsx`.
 
 ## 🔧 Comandos Disponibles
 

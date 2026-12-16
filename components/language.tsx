@@ -60,10 +60,11 @@ const english = {
   'Cuéntame qué tienes en mente. Juntos podemos encontrar la solución adecuada para tu proyecto.': 'Tell me what you have in mind. Together we can find the right solution for your project.',
   'ESCRÍBEME': 'EMAIL ME', 'México': 'Mexico', 'CUÉNTAME MÁS': 'TELL ME MORE', 'Envíame un mensaje': 'Send me a message',
   'Nombre': 'Name', 'Correo electrónico': 'Email address', 'Teléfono': 'Phone', 'Asunto': 'Subject', 'Mensaje': 'Message',
-  'Tu nombre': 'Your name', 'Tu teléfono': 'Your phone', '¿En qué puedo ayudarte?': 'How can I help?', 'Cuéntame sobre tu proyecto...': 'Tell me about your project...', 'Preparar correo': 'Prepare email',
-  'Se abrirá tu aplicación de correo para que puedas revisar y enviar el mensaje.': 'Your email app will open so you can review and send the message.',
-  'Revisa tu aplicación de correo y envía el mensaje desde allí. Si no se abrió, escribe directamente a eduardoherdezt@gmail.com.': 'Check your email app and send your message from there. If it did not open, email eduardoherdezt@gmail.com directly.',
-  'Correo': 'Email', 'No proporcionado': 'Not provided',
+  'Tu nombre': 'Your name', 'Tu teléfono': 'Your phone', '¿En qué puedo ayudarte?': 'How can I help?', 'Cuéntame sobre tu proyecto...': 'Tell me about your project...',
+  'Enviar mensaje': 'Send message', 'Enviando...': 'Sending...',
+  'Tu mensaje se enviará mediante Formspree.': 'Your message will be sent through Formspree.',
+  'Mensaje enviado. Gracias por contactarme.': 'Message sent. Thank you for getting in touch.',
+  'No se pudo enviar el mensaje. Inténtalo de nuevo o escribe a eduardoherdezt@gmail.com.': 'Your message could not be sent. Please try again or email eduardoherdezt@gmail.com.',
   'Diseño, tecnología y soluciones con propósito.': 'Design, technology, and solutions with purpose.', 'VOLVER ARRIBA': 'BACK TO TOP', 'HECHO CON ATENCIÓN AL DETALLE': 'MADE WITH ATTENTION TO DETAIL',
 } as const
 

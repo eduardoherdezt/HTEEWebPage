@@ -112,7 +112,7 @@ En `app/globals.css`, busca `background:` y cambia los colores.
 - Carrusel → 3 proyectos
 - Servicios → 3 servicios detallados
 - Proyectos → Galerías con fotos
-- Contacto → Formulario que prepara un correo en la aplicación del visitante
+- Contacto → Formulario enviado mediante Formspree
 
 ---
 
@@ -194,8 +194,9 @@ app/
 Las galerías muestran marcadores hasta que agregues tus fotos o videos.
 
 **¿Funciona el formulario?**
-El formulario abre la aplicación de correo del visitante con el mensaje preparado.
-El visitante debe revisarlo y enviarlo; la página no envía correos automáticamente.
+El formulario envía los datos mediante Formspree y confirma si el servicio los
+aceptó. Verifica en Formspree el correo de destino y prueba la entrega después
+de publicar. La URL del formulario se configura en `components/contact-section.tsx`.
 
 **¿Puedo cambiar los colores?**
 Totalmente. En `app/globals.css` están todos los colores.
